@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Dice Roller</string>
+    <string name="roll_button">Roll</string>
+    <string name="dice_content_desc">Dice face</string>
+    <string name="dice_value_default">Value: 1</string>
+    <string name="dice_value_format">Value: %d</string>
+</resources>
