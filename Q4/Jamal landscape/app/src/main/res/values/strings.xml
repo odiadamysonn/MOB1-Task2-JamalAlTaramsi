@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation_1_title">Keep Moving Forward</string>
+    <string name="affirmation_1_desc">Small steps every day build real momentum.</string>
+    <string name="affirmation_2_title">Consistency Beats Intensity</string>
+    <string name="affirmation_2_desc">Show up even on slow days.</string>
+    <string name="affirmation_3_title">Progress Over Perfection</string>
+    <string name="affirmation_3_desc">Debug, learn, and iterate.</string>
+    <string name="affirmation_4_title">Stay Curious</string>
+    <string name="affirmation_4_desc">Every error is a clue to how the system works.</string>
+    <string name="affirmation_5_title">Own Your Craft</string>
+    <string name="affirmation_5_desc">Clean structure saves hours later.</string>
+    <string name="affirmation_6_title">Trust the Process</string>
+    <string name="affirmation_6_desc">Your effort today shapes tomorrow.</string>
+</resources>
