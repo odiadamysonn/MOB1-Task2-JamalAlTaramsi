@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Tip Calculator</string>
+    <string name="title_calculate_tip">Calculate Tip</string>
+    <string name="hint_bill_amount">Bill Amount</string>
+    <string name="hint_tip_percent">Tip Percentage (%%)</string>
+    <string name="switch_round_up">Round up tip?</string>
+    <string name="tip_amount_format">Tip Amount: %s</string>
+</resources>
